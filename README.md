@@ -1,3 +1,3 @@
-# bc-clone-05
+# vc-clone-05
 this practical for clone directory
 author rashmi
